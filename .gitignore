@@ -1,0 +1,4 @@
+.room-concept-runtime/
+node_modules/
+.env
+.env.*
