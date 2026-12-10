@@ -11,10 +11,7 @@ For an assessment, explain the recommendation in plain language. Add a diagram i
 
 ## Start with the client
 
-When the client invokes the skill without a clear brief, ask one question about what they want to achieve. Offer two paths when the client's choice is unclear.
-
-1. **Design from a brief.** Tell me what space you want to create or change, who will use it, and what it needs to do.
-2. **Convert a drawing.** Upload a floor plan, PDF, or hand sketch. Tell me whether to recreate it as drawn or try changes. Include any known measurements.
+When the client invokes the skill without a clear brief, ask “Are we designing a space from a brief, or working from a sketch or floor plan?” When a drawing is supplied and its purpose is unclear, ask whether to trace the drawing or explore changes.
 
 If the client chose a path, supplied a brief, or attached a drawing, use it before asking anything. Ask one missing question per turn and wait for the answer. Pick the question that most changes the layout. Use [Guided intake for South Indian homes](references/south-indian-intake.md) for local terminology, plot dimensions, and the order of follow-ups. Use [Client intake](references/client-intake.md) for drawing measurements and the brief record. When the brief is clear or the client asks for an immediate draft, proceed with any remaining reversible assumptions labeled.
 
