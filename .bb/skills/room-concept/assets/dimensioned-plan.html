@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>{{title}} · Dimensioned plan</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #162720; background: white; font: 10pt/1.35 Arial, sans-serif; }
+  .sheet { width: 297mm; min-height: 210mm; padding: 9mm 11mm 7mm; display: flex; flex-direction: column; }
+  header { display: flex; justify-content: space-between; gap: 8mm; align-items: end; border-bottom: 1.5pt solid #23463d; padding-bottom: 3mm; }
+  header p { margin: 1mm 0 0; }
+  h1 { margin: 0; font: 23pt/1.1 Georgia, serif; }
+  h2 { font-size: 11pt; line-height: 1.25; margin: 0 0 1.3mm; }
+  .meta { text-align: right; flex-shrink: 0; line-height: 1.45; }
+  main { display: grid; grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr); gap: 6mm; padding-top: 4mm; flex: 1; }
+  .drawing svg { display: block; width: 100%; max-height: 153mm; }
+  section { margin: 0 0 3.5mm; break-inside: avoid; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.6pt; }
+  th, td { padding: 1.1mm 1.5mm; text-align: left; border-bottom: 0.45pt solid #ccd5d0; }
+  thead { background: #e6efea; }
+  .areas th:last-child, .areas td:last-child { text-align: right; white-space: nowrap; }
+  .openings td:last-child { white-space: nowrap; }
+  .total { font-weight: bold; }
+  .notes { font-size: 8.6pt; line-height: 1.4; }
+  .notes p { margin: 0 0 1.2mm; }
+  footer { border-top: 0.8pt solid #23463d; padding-top: 2mm; display: flex; justify-content: space-between; gap: 6mm; font-size: 8pt; }
+</style>
+<div class="sheet">
+  <header>
+    <div><h1>{{title}} · Dimensioned plan</h1><p>{{levelSummary}}</p></div>
+    <div class="meta">{{metadata}}</div>
+  </header>
+  <main>
+    <div class="drawing">{{plan}}</div>
+    <aside>
+      <section class="areas">
+        <h2>{{areaLabel}}</h2>
+        <table><thead><tr><th scope="col">{{areaItemLabel}}</th><th scope="col">{{areaValueLabel}}</th></tr></thead><tbody>{{areaRows}}</tbody></table>
+      </section>
+      <section class="openings">
+        <h2>Door, window and opening schedule</h2>
+        <table><thead><tr><th scope="col">Tag</th><th scope="col">Location or type</th><th scope="col">{{openingSizeLabel}}</th></tr></thead><tbody>{{openingRows}}</tbody></table>
+      </section>
+      <section class="notes"><h2>Dimensions and site checks</h2>{{drawingNotes}}</section>
+    </aside>
+  </main>
+  <footer>{{footer}}</footer>
+</div>

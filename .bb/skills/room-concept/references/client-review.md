@@ -10,10 +10,19 @@ Use this when preparing a client sheet, walking someone through the model, or an
 
 ## Issue the PDF report and model link
 
-- Export an actual PDF sized for reading or printing. Include the project name, revision, date, review status, brief summary, annotated plan, matching 3D views, dimension sources, open checks, and a clickable model link. A one-page report can cover a simple room. Add pages when the plan or notes need more space to stay readable. Call it a concept report and state its intended use.
+- Start every project or model PDF with two pages. Use page 1 for the client overview, annotated plan, matching 3D view, and model access. Use later pages for additional floors, options, or comparisons when needed. Put the dimensioned drawing on page 2, including for a single-room project.
 - Pair the report with an editable model link for the same revision. When the client needs a stable review copy, use a versioned link where available. Check the PDF for legible labels and clipped content. Open the link and verify that the expected plan loads, 3D opens, and the link works for the intended audience.
 - Label a BB Connect preview as sign-in required. Use the `share-server-links` skill for BB preview setup. A download of the PDF can be forwarded as a file.
 - When the user authorizes public access for a project, use an approved public host and publish only the agreed client deliverables. Verify the exact URL in a signed-out browser before calling it open to anyone. If public hosting is unavailable, deliver the PDF and the available restricted link with the access requirement stated.
+
+## Page 2 · Dimensioned plan
+
+Use the [dimensioned plan template](../assets/dimensioned-plan.html) as a print layout. Fill its placeholders with the current project's plan and data. Adapt the page composition for multiple floors and continue the drawing on later sheets if the labels need more space.
+
+- Draw the same revision as page 1. Show overall boundaries, key clear inside dimensions, walls, door swings, and openings. For whole-house plans, show the road edge, front and car gates, and north when known. For room-only plans, show adjacent access and the measured room envelope. Use the client's units and label proposed or unverified dimensions. Use written dimensions when print scale is unverified.
+- Tag the doors, windows, vents, gates, and other relevant openings on the drawing. Use matching tags in a table with their location and sizes. Include widths and heights where confirmed. Mark unavailable sizes and site services for verification. Use the actual project brief and geometry for every value.
+- Include a project title, floor, revision, date, review status, and sheet number. Show the relevant area breakdown and how areas are counted. For a whole plot, reconcile the plot, enclosed footprint, parking and open space without double-counting. For a room, use the room area and any relevant subareas. Keep concept-stage assumptions and site checks beside the drawing.
+- Before delivery, inspect the exported page at print size. Match the plan and schedule tags, check gate orientation and dimension units, and verify that the area totals and revision agree with page 1 and the model.
 
 ## Explain it in the meeting
 
